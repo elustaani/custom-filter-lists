@@ -8302,7 +8302,6 @@ vertexai.google.com^
 ||webull.com^
 ||webwave.me^
 ||weDevs.com^
-||weebly.com^
 ||weflayr.com^
 ||weguru.net^
 ||weights.gg^
@@ -8376,8 +8375,6 @@ vertexai.google.com^
 ||wo.ai^
 ||woebothealth.com^
 ||wolai.com^
-||wolframalpha.com^
-||wolt.com^
 ||wombo.ai^
 ||wombo.art^
 ||wondavr.com^
