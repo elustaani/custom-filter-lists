@@ -3711,7 +3711,6 @@ grok.x.com^
 ||heraai.co^
 ||herahaven.com^
 ||herbie.ai^
-||Here you go — stacked, one per line, copy-paste ready for your slide. This is 500+ tools, and directories like There's An AI For That track 57,116 tools, Toolify tracks 31,471 AIs, so this is still only a sample:^
 ||hermes-agent.nousresearch.com^
 ||heroku.com^
 ||heroz.jp^
