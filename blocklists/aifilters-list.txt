@@ -686,7 +686,6 @@ alice.yandex.ru^
 ||andre.ai^
 ||andreessen.ai^
 ||andrew.ai^
-||android.com^
 ||androidify.com^
 ||andromeda.ai^
 ||andsend.com^
