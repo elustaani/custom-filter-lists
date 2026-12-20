@@ -6957,7 +6957,6 @@ powerva.microsoft.com^
 ||shift-ai.co.jp^
 ||shift-technology.com^
 ||shmooz.ai^
-||shop.app^
 ||shopdeft.com^
 ||shopify.com^
 ||shopify.dev^
